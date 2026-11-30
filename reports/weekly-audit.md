@@ -11,7 +11,7 @@ on a fresh SQLite database.
 
 | Metric | Value |
 | --- | --- |
-| Run date (UTC) | 2026-11-23 |
+| Run date (UTC) | 2026-11-30 |
 | Alerts delivered | 1000 |
 | Incidents created | 1 |
 | Alerts counted as deduplicated | 999 |
@@ -22,11 +22,11 @@ on a fresh SQLite database.
 
 | Percentile | Milliseconds |
 | --- | --- |
-| p50 | 0.639 |
-| p95 | 1.574 |
-| p99 | 1.768 |
-| mean | 0.783 |
-| max | 15.791 |
+| p50 | 0.416 |
+| p95 | 1.567 |
+| p99 | 10.710 |
+| mean | 1.199 |
+| max | 168.700 |
 
 ## Environment
 
@@ -34,4 +34,4 @@ on a fresh SQLite database.
 | --- | --- |
 | Python | 3.12.16 |
 | Platform | Linux-7.0.0-1020-azure-x86_64-with-glibc2.43 |
-| Alertmanager release checked | v0.35.0 |
+| Alertmanager release checked | v0.35.1 |
